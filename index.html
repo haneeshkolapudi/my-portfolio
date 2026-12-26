@@ -6,127 +6,82 @@
     <title>My Portfolio | Web Developer</title>
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+        /* Professional improvements */
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #101827;
-            color: white;
-            line-height: 1.6;
-        }
+body {
+    background: linear-gradient(135deg, #0f172a, #111827);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
 
-        header {
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #172337;
-            position: sticky;
-            top: 0;
-        }
+header {
+    border-bottom: 1px solid #334155;
+    backdrop-filter: blur(10px);
+}
 
-        header h2 {
-            color: #38bdf8;
-        }
+.hero h1 {
+    animation: fadeIn 1.2s ease;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-        }
+.hero h2 {
+    color: #38bdf8;
+}
 
-        nav a:hover {
-            color: #38bdf8;
-        }
+.hero p {
+    font-size: 18px;
+}
 
-        .hero {
-            min-height: 75vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 40px 20px;
-        }
+.btn {
+    display: inline-block;
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(56,189,248,0.3);
+}
 
-        .hero h1 {
-            font-size: 48px;
-            margin-bottom: 10px;
-        }
+.btn:hover {
+    background: #38bdf8;
+    color: #101827;
+    transform: translateY(-4px);
+    box-shadow: 0 0 22px rgba(56,189,248,0.6);
+}
 
-        .hero span {
-            color: #38bdf8;
-        }
+.card {
+    transition: 0.3s ease;
+}
 
-        .hero p {
-            color: #cbd5e1;
-            margin: 15px 0 25px;
-        }
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 25px rgba(56,189,248,0.15);
+}
 
-        .btn {
-            background: #0284c7;
-            color: white;
-            padding: 12px 25px;
-            border-radius: 6px;
-            text-decoration: none;
-        }
+section {
+    animation: fadeIn 1s ease;
+}
 
-        section {
-            padding: 65px 8%;
-            text-align: center;
-        }
+section p {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
 
-        section h2 {
-            color: #38bdf8;
-            margin-bottom: 25px;
-        }
+#contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
 
-        .skills, .projects {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 18px;
-        }
+#contact a:hover {
+    text-decoration: underline;
+}
 
-        .card {
-            background: #1e293b;
-            padding: 25px;
-            border-radius: 10px;
-            width: 250px;
-            border: 1px solid #334155;
-        }
-
-        .card p {
-            color: #cbd5e1;
-            margin-top: 10px;
-        }
-
-        footer {
-            background: #172337;
-            padding: 25px;
-            text-align: center;
-            color: #cbd5e1;
-        }
-
-        @media(max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 7px;
-            }
-
-            .hero h1 {
-                font-size: 34px;
-            }
-        }
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
     </style>
 </head>
 
