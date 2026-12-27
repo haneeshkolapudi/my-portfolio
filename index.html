@@ -119,6 +119,16 @@ section p {
 }
 
 @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
    /* Hero section improvements */
 
 .welcome {
@@ -184,43 +194,6 @@ section p {
     background: #0284c7;
     transform: translateY(-4px);
 }
-/* Mobile Responsive Design */
-@media (max-width: 768px) {
-
-    header {
-        flex-direction: column;
-        gap: 15px;
-        padding: 15px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    nav a {
-        font-size: 14px;
-    }
-
-    .hero {
-        padding: 60px 15px;
-    }
-
-    .hero h1 {
-        font-size: 36px;
-    }
-
-    section {
-        padding: 45px 15px;
-    }
-
-    .project-container {
-        grid-template-columns: 1fr;
-    }
-}
-
 /* Mobile Responsive Design */
 @media (max-width: 768px) {
 
