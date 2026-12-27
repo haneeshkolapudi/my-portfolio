@@ -53,7 +53,52 @@ header {
     border-color: #38bdf8;
     box-shadow: 0 8px 25px rgba(56,189,248,0.15);
 }
+/* Professional Project Cards */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
 
+.project-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.15);
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.project-card span {
+    display: block;
+    color: #94a3b8;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 18px;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
 section {
     animation: fadeIn 1s ease;
 }
@@ -153,31 +198,27 @@ section p {
         <div class="card">Web Design</div>
     </div>
 </section>
-   <section id="projects">
+  <section id="projects">
     <h2>My Projects</h2>
+    <div class="project-container">
 
-    <div class="projects">
-
-        <div class="card">
+        <div class="project-card">
             <h3>Personal Portfolio Website</h3>
-            <p>A responsive personal website
-            showcasing my skills and profile.</p>
-            <a href="https://haneeshkolapudi.github.io/my-portfolio/"
-               class="btn">View Project</a>
+            <p>A responsive portfolio website built using HTML and CSS.</p>
+            <span>HTML | CSS</span>
+            <a href="https://haneeshkolapudi.github.io/my-portfolio/" target="_blank">View Project</a>
         </div>
 
-        <div class="card">
+        <div class="project-card">
             <h3>Restaurant Website</h3>
-            <p>A sample restaurant website
-            with menu and contact details.</p>
-            <p><strong>Coming Soon</strong></p>
+            <p>A planned responsive website for a restaurant.</p>
+            <span>Coming Soon</span>
         </div>
 
-        <div class="card">
+        <div class="project-card">
             <h3>Business Landing Page</h3>
-            <p>A sample landing page for a
-            fictional business.</p>
-            <p><strong>Coming Soon</strong></p>
+            <p>A planned landing page for a modern business.</p>
+            <span>Coming Soon</span>
         </div>
 
     </div>
@@ -188,26 +229,13 @@ section p {
 
    <section id="contact">
     <h2>Contact Me</h2>
+    <p>Have a project or opportunity in mind? Let's connect!</p>
 
-    <p>
-        Interested in working together?
-        Feel free to contact me!
-    </p>
-
-    <p>
-        Email:
-        <a href="mailto:haneeshkolapudi@gmail.com">
-            haneeshkolapudi@gmail.com
-        </a>
-    </p>
-
-    <p>
-        GitHub:
+    <div class="contact-details">
+        <a href="mailto:haneeshkolapudi@gmail.com">Email Me</a>
         <a href="https://github.com/haneeshkolapudi"
-           target="_blank">
-            Visit My GitHub
-        </a>
-    </p>
+           target="_blank">GitHub Profile</a>
+    </div>
 </section>
     <footer>
         <p>© 2026 My Portfolio. All rights reserved.</p>
